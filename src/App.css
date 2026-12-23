@@ -1,0 +1,47 @@
+.page { width: min(1120px, 100%); min-height: 100svh; margin: 0 auto; padding: 0 58px; box-sizing: border-box; display: flex; flex-direction: column; }
+.topbar { height: 83px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #202536; }
+.brand { display: flex; align-items: center; gap: 10px; color: #f7f6fc; text-decoration: none; font-size: 12px; font-weight: 800; letter-spacing: 1.7px; }
+.brand-mark { color: #a89aff; font-size: 22px; }
+.top-note { color: #878b9c; font-size: 12px; letter-spacing: .2px; }
+.game-layout { flex: 1; display: grid; grid-template-columns: .78fr 1.22fr; gap: 58px; align-items: center; padding: 64px 0 75px; }
+.intro { padding: 8px 0 0 2px; }
+.eyebrow { display: flex; align-items: center; gap: 9px; margin: 0 0 25px; color: #a99cff; font-size: 10px; font-weight: 700; letter-spacing: 2px; }
+.eyebrow span { width: 6px; height: 6px; background: #9b8bff; border-radius: 50%; box-shadow: 0 0 12px #9b8bff; }
+h1 { margin: 0; color: #f6f5fa; font-size: clamp(40px, 5vw, 59px); font-weight: 750; letter-spacing: -2.8px; line-height: 1.08; }
+h1 em { color: #a89aff; font-style: normal; }
+.description { max-width: 330px; margin-top: 19px; color: #9295a6; font-size: 14px; line-height: 1.8; }
+.score-row { display: flex; gap: 12px; margin-top: 34px; }
+.score-card, .best-card { height: 69px; border: 1px solid #292d40; border-radius: 10px; background: #171b2b; display: flex; align-items: center; box-sizing: border-box; }
+.score-card { flex: 1; padding: 0 15px; gap: 12px; }
+.score-icon { display: grid; place-items: center; width: 33px; height: 33px; color: #f5cc72; background: #302c3c; border-radius: 9px; font-size: 20px; }
+.score-card div { display: flex; flex-direction: column; gap: 2px; }
+.score-card small, .best-card span { color: #85899c; font-size: 10px; }
+.score-card strong, .best-card strong { color: #f3f2f8; font-size: 19px; line-height: 1; font-variant-numeric: tabular-nums; }
+.best-card { min-width: 102px; padding: 0 14px; flex-direction: column; align-items: flex-start; justify-content: center; gap: 5px; }
+.play-button { width: 100%; height: 52px; display: flex; align-items: center; justify-content: space-between; margin-top: 17px; padding: 0 18px; color: white; background: #8070f4; border: 0; border-radius: 8px; font: 600 13px var(--sans); cursor: pointer; transition: background .18s, transform .18s; }
+.play-button:hover { background: #9587ff; transform: translateY(-1px); }
+.play-button span { font-size: 20px; font-weight: 400; }
+.tip { display: flex; align-items: center; gap: 8px; margin-top: 22px; color: #797e91; font-size: 10px; }
+.tip span { color: #a99aff; }
+.arcade-card { overflow: hidden; background: #171b2b; border: 1px solid #2a2e41; border-radius: 13px; box-shadow: 0 24px 70px #07091070; }
+.card-top, .card-bottom { height: 49px; display: flex; align-items: center; justify-content: space-between; padding: 0 17px; box-sizing: border-box; }
+.card-top { border-bottom: 1px solid #272b3d; }
+.live-label { display: flex; align-items: center; gap: 8px; color: #d1d2dc; font-size: 10px; font-weight: 600; }
+.live-dot { width: 7px; height: 7px; border-radius: 50%; background: #707589; }
+.live-dot.active { background: #84e0b6; box-shadow: 0 0 9px #84e0b6; }
+.game-number { color: #777c91; font: 10px var(--mono); }
+.canvas-wrap { position: relative; height: clamp(250px, 31vw, 370px); min-height: 250px; background: #11182b; }
+.canvas-frame, .canvas-frame canvas { display: block; width: 100%; height: 100%; }
+.game-overlay { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; flex-direction: column; pointer-events: none; background: #11182b20; }
+.overlay-icon { color: #ffd66b; font-size: 38px; text-shadow: 0 0 24px #ffd66b80; }
+.game-overlay p { margin: 9px 0 4px; color: #f0eff8; font-size: 15px; font-weight: 650; }
+.game-overlay > span { color: #969bb0; font-size: 10px; }
+.card-bottom { border-top: 1px solid #272b3d; color: #797e91; font-size: 9px; }
+.controls { display: flex; align-items: center; gap: 5px; }
+kbd { min-width: 21px; height: 20px; display: grid; place-items: center; box-sizing: border-box; color: #d5d5e0; background: #252a3d; border: 1px solid #353a50; border-radius: 4px; font: 11px var(--mono); }
+.controls > span { margin-left: 5px; }
+.powered { font: 8px var(--mono); letter-spacing: .6px; }
+.powered b { color: #aaa0ff; font-weight: 700; }
+footer { height: 56px; display: flex; align-items: center; justify-content: space-between; border-top: 1px solid #202536; color: #707587; font-size: 9px; letter-spacing: .35px; }
+@media (max-width: 800px) { .page { padding: 0 25px; } .game-layout { grid-template-columns: 1fr; gap: 38px; padding: 47px 0; } .intro { max-width: 480px; width: 100%; margin: auto; } .arcade-card { max-width: 620px; width: 100%; margin: auto; } .canvas-wrap { height: clamp(250px, 55vw, 360px); } }
+@media (max-width: 480px) { .page { padding: 0 17px; } .topbar { height: 65px; } .top-note { font-size: 10px; } .game-layout { padding: 37px 0 42px; gap: 30px; } .eyebrow { margin-bottom: 18px; } h1 { font-size: 46px; } .description { font-size: 13px; margin-top: 14px; } .score-row { margin-top: 23px; } .canvas-wrap { min-height: 230px; height: 60vw; } .card-top, .card-bottom { padding-inline: 11px; } .powered { display: none; } footer { font-size: 8px; } }
